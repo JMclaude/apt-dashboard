@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광명한진타운 현황 요약</title>
+<meta name="claude:search" content="경기 광명시 광명동 광명한진타운 아파트의 공개 자료를 한 장으로 요약한 브리핑 페이지. 핵심 수치 타일, 정비사업 단계 막대, 호재와 리스크 카드(사실·의견 구분), 확인 필요 사항, 출처 목록으로 구성된 대시보드형 문서.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+  :root { color-scheme: light; --bg:#eef2f6; --card:#fff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#0f766e; --good:#15803d; --risk:#b91c1c; --now:#f59e0b; --op-bg:#fff7ed; --op-ink:#7c2d12; --warn:#fef9c3; }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 "IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif; overflow-x:clip; }
+  main { max-width:1200px; margin:0 auto; padding:40px 28px 56px; display:flex; flex-direction:column; gap:20px; }
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+  h1 { margin:0; font-size:34px; line-height:1.15; }
+  .meta { color:var(--muted); font-size:14px; margin-top:4px; }
+  .pill { background:var(--card); border-radius:999px; padding:8px 16px; font-size:14px; font-weight:700; color:var(--accent); }
+  .kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+  .kpi, .box, .card { background:var(--card); border-radius:14px; }
+  .kpi { padding:18px 20px; }
+  .kpi .l, .kpi .s { font-size:13px; color:var(--muted); }
+  .kpi .v { font-size:34px; font-weight:700; line-height:1.2; color:var(--accent); }
+  .box { padding:18px 20px; }
+  .box-h { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font-size:14px; font-weight:700; }
+  .box-h span:last-child { color:var(--muted); font-weight:500; }
+  .steps-wrap { overflow-x:auto; }
+  .steps { display:grid; grid-template-columns:repeat(9,minmax(80px,1fr)); gap:6px; margin-top:12px; font-size:12.5px; text-align:center; }
+  .steps .bar { height:8px; border-radius:4px; background:var(--line); }
+  .steps .done .bar { background:var(--accent); } .steps .now .bar { background:var(--now); }
+  .steps b { display:block; margin-top:6px; line-height:1.3; } .steps span { color:var(--muted); }
+  .plan { margin:12px 0 0; font-size:13.5px; color:var(--muted); }
+  .cols { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+  .col { display:flex; flex-direction:column; gap:12px; }
+  .col h2 { margin:0; font-size:16px; } .col.good h2 { color:var(--good); } .col.risk h2 { color:var(--risk); }
+  .card { overflow:hidden; }
+  .card .f { padding:14px 18px 10px; }
+  .card h3 { margin:0 0 4px; font-size:16px; }
+  .card .o { background:var(--op-bg); padding:10px 18px; font-size:14px; color:var(--op-ink); }
+  .warn { background:var(--warn); border-radius:14px; padding:14px 20px; font-size:14px; }
+  .warn ul { margin:6px 0 0; padding-left:18px; } .warn li { margin:3px 0; }
+  a.src { font-size:11.5px; color:var(--muted); text-decoration:none; white-space:nowrap; }
+  a.src:hover { color:var(--accent); text-decoration:underline; }
+  .card .o a.src { color:#9a5b33; }
+  details { font-size:13px; color:var(--muted); }
+  summary { cursor:pointer; font-weight:700; color:var(--ink); font-size:14px; }
+  .srclist { columns:2; column-gap:24px; margin-top:8px; }
+  .srclist p { margin:0 0 5px; break-inside:avoid; } .srclist p:target { background:#fff3c4; }
+  .srclist a { color:var(--accent); }
+  .foot { font-size:13px; color:var(--muted); }
+  .foot a { color:var(--accent); }
+  @media (max-width:860px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .cols { grid-template-columns:1fr; } .srclist { columns:1; } }
+  @media (max-width:480px) { main { padding:28px 16px 40px; } h1 { font-size:28px; } .kpi .v { font-size:28px; } }
+  @media print { body { background:#fff; } .kpi, .box, .card { border:1px solid var(--line); } }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div>
+    <h1>광명한진타운 현황</h1>
+    <div class="meta">경기 광명시 광명동 · 공개 자료 5건 · 2026-12-13 작성 · 매수 의견 없이 사실과 인용만 정리 · 호가·시세는 싣지 않음</div>
+  </div>
+  <div class="pill">정비사업 추진 소식 없음</div>
+</header>
+
+<section class="kpis">
+  <div class="kpi"><div class="l">세대수</div><div class="v">1,633</div><div class="s">호가표 기준</div></div>
+  <div class="kpi"><div class="l">준공</div><div class="v">1997.06</div><div class="s">30년차 [정보 1]</div></div>
+  <div class="kpi"><div class="l">최근접역</div><div class="v">5분</div><div class="s">광명사거리역 도보 · 호가표 기준</div></div>
+  <div class="kpi"><div class="l">용적률</div><div class="v">323%</div><div class="s">주차 1,722대(세대당 약 1.05대) [정보 1]</div></div>
+</section>
+
+<section class="box">
+  <div class="box-h"><span>정비사업 단계</span><span>다음 단계: 예비안전진단</span></div>
+  <div class="steps-wrap"><div class="steps">
+    <div class="now"><div class="bar"></div><b>재건축 연한</b><span>2027 도래</span></div>
+    <div><div class="bar"></div><b>예비안전진단</b><span>미정</span></div>
+    <div><div class="bar"></div><b>정밀안전진단</b><span>미정</span></div>
+    <div><div class="bar"></div><b>정비구역 지정</b><span>미정</span></div>
+    <div><div class="bar"></div><b>추진위 승인</b><span>미정</span></div>
+    <div><div class="bar"></div><b>조합설립</b><span>미정</span></div>
+    <div><div class="bar"></div><b>시공사 선정</b><span>미정</span></div>
+    <div><div class="bar"></div><b>사업시행·관리처분</b><span>미정</span></div>
+    <div><div class="bar"></div><b>이주·착공</b><span>미정</span></div>
+  </div></div>
+  <p class="plan">공식 자료와 기사에서 재건축·리모델링 추진 사실을 찾지 못했습니다. 사용승인일이 1997-06-25라 준공 30년이 되는 시점은 2027-06입니다. [정보 1]</p>
+</section>
+
+<section class="cols">
+  <div class="col good">
+    <h2>호재 2</h2>
+    <div class="card">
+      <div class="f"><h3>광명뉴타운·철산 재건축</h3>철산·하안 택지지구의 저층 10개 단지 재건축이 16년여 만에 마무리돼 1만4,804가구 규모의 고층 단지로 바뀌었습니다. 광명동 재개발은 5R·9R·11R·12R구역이 진행 중입니다. [보도 1]</div>
+      <div class="o"><b>의견</b> · 같은 기사는 다음 정비 수요로 철산주공12·13단지 등 중층 재건축을 꼽습니다. [보도 1]</div>
+    </div>
+    <div class="card">
+      <div class="f"><h3>대단지·주차</h3>12개 동 1,633세대, 지상 최고 25층·지하 3층 단지입니다. 주차는 1,722대로 세대당 1대를 넘습니다. [정보 1]</div>
+    </div>
+  </div>
+  <div class="col risk">
+    <h2>리스크 3</h2>
+    <div class="card">
+      <div class="f"><h3>높은 용적률</h3>용적률은 323%, 건폐율은 25%입니다. [정보 1]</div>
+    </div>
+    <div class="card">
+      <div class="f"><h3>규제</h3>광명시 아파트는 2025-10-15 대책으로 규제지역·토지거래허가구역이 됐고 지정 기간은 2026-12-31까지입니다. 2026-11-03 보도 기준 경기도는 연장 여부를 시·군 의견으로 모으는 중이었고, 재지정 고시는 확인하지 못했습니다. [보도 2][보도 3]</div>
+    </div>
+    <div class="card">
+      <div class="f"><h3>도로 정체</h3>철산·하안 재건축 뒤 안양천로와 서부간선로 교통 정체가 새 문제로 지적됩니다. [보도 1]</div>
+    </div>
+  </div>
+</section>
+
+<section class="warn">
+  <b>확인 필요</b>
+  <ul>
+    <li><b>추진 여부</b>: 2023-11 광명시가 정밀안전진단을 발주한 13곳(하안주공1~12단지, 철산KBS우성) 목록에 이 단지는 없습니다. 이후 안전진단 신청 여부는 확인하지 못했습니다. [보도 4]</li>
+    <li><b>연차 표기</b>: 세이프홈즈 페이지 안에서 '30년차'와 '경과연수 29년'이 함께 나옵니다. 사용승인일(1997-06-25) 기준으로 읽어야 합니다. [정보 1]</li>
+  </ul>
+</section>
+
+<details>
+  <summary>인용 출처 5건</summary>
+  <div class="srclist">
+    <p id="src-보도-1">보도 1 · 아시아경제 · 2026-02-09 · &#x27;연탄 때던 저층 단지였는데&#x27;…1만4000가구 고층아파트로 상전벽해 · <a href="https://view.asiae.co.kr/article/2026020614522887156">링크</a></p>
+    <p id="src-보도-2">보도 2 · YTN · 2025-10-15 · 서울 전역 및 경기 12개 지역, 규제지역으로 지정 · <a href="https://www.ytn.co.kr/_ln/0102_202510151346196065">링크</a></p>
+    <p id="src-보도-3">보도 3 · 서울경제TV · 2026-11-03 · 경기도, 토지거래 규제 89% 풀렸지만…연말 아파트 규제는 미정 · <a href="https://www.sentv.co.kr/article/view/sentv202611030180">링크</a></p>
+    <p id="src-보도-4">보도 4 · 아주경제 · 2023-11-21 · 하안주공1~12단지 등 광명 13곳 정밀안전진단한다…재건축 &#x27;붐&#x27; · <a href="https://www.ajunews.com/view/20231120134247649">링크</a></p>
+    <p id="src-정보-1">정보 1 · 세이프홈즈 · 광명한진타운 건물 정보 · <a href="https://safehomes.kr/risk-map/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EA%B4%91%EB%AA%85%EC%8B%9C/%EA%B4%91%EB%AA%85%EB%8F%99/%EC%95%84%ED%8C%8C%ED%8A%B8/building/%EA%B4%91%EB%AA%85%ED%95%9C%EC%A7%84%ED%83%80%EC%9A%B4/109816">링크</a></p>
+  </div>
+</details>
+<div class="foot">조사 범위와 한계, 항목별 근거는 <a href="조사자료.md">조사자료</a>에 있습니다.</div>
+
+</main>
+<script>
+{
+  // [보도 1] 같은 출처 태그를 출처 목록 링크로 바꾸고, 누르면 목록을 펼친다.
+  const pattern = /\[(보도|정보|후기) (\d+)\]/g;
+  const details = document.querySelector("details");
+  const walker = document.createTreeWalker(document.querySelector("main"), NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) {
+    const n = walker.currentNode;
+    if (pattern.test(n.nodeValue) && !n.parentElement.closest("details")) nodes.push(n);
+    pattern.lastIndex = 0;
+  }
+  for (const n of nodes) {
+    const frag = document.createDocumentFragment();
+    let last = 0;
+    n.nodeValue.replace(pattern, (m, kind, num, idx) => {
+      frag.append(n.nodeValue.slice(last, idx));
+      const a = document.createElement("a");
+      a.className = "src"; a.href = `#src-${kind}-${num}`; a.textContent = m;
+      a.addEventListener("click", () => { details.open = true; });
+      frag.append(a);
+      last = idx + m.length;
+    });
+    frag.append(n.nodeValue.slice(last));
+    n.replaceWith(frag);
+  }
+}
+</script>
+</body>
+</html>
