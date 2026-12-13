@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>구로주공 1·2차 요약 보고서 (2026-09-13 ~ 12-13)</title>
+<meta name="claude:search" content="서울 구로구 구로주공 1·2차 재건축의 2026년 9~12월 보도자료, 분석 글, 임장기를 주제별 사실·의견 카드로 정리한 상세 보고서. 재건축 타임라인, 호재와 리스크, 출처 간 불일치와 신빙성 판단, 전체 출처 목록을 담고 있다.">
+<style>
+  :root {
+    --bg: #f6f7f9; --paper: #ffffff; --ink: #1d2330; --muted: #667085; --line: #e3e6eb;
+    --fact: #2f6fdb; --fact-bg: #f2f6fd; --opin: #c9741a; --opin-bg: #fdf6ee;
+    --warn: #8a5a00; --warn-bg: #fff8e1; --good: #1f8a5b; --risk: #c23b3b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.65 "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 80px; }
+  header h1 { margin: 0 0 6px; font-size: 26px; }
+  header .meta { color: var(--muted); font-size: 14px; }
+  .notice { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; margin: 18px 0 8px; font-size: 14px; }
+  .notice ul { margin: 6px 0 0; padding-left: 20px; }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+  .legend b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }
+  nav { margin: 18px 0 0; font-size: 14px; }
+  nav a { margin-right: 14px; color: var(--fact); text-decoration: none; }
+  h2 { font-size: 22px; margin: 44px 0 4px; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+  h2.good { border-color: var(--good); } h2.risk { border-color: var(--risk); }
+  h3 { font-size: 17px; margin: 30px 0 10px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px 12px; border-top: 4px solid var(--line); }
+  .card.fact { border-top-color: var(--fact); }
+  .card.opin { border-top-color: var(--opin); background: var(--opin-bg); }
+  .card .label { font-size: 12px; font-weight: 700; letter-spacing: .04em; margin-bottom: 4px; }
+  .card.fact .label { color: var(--fact); } .card.opin .label { color: var(--opin); }
+  .card ul { margin: 0; padding-left: 18px; } .card li { margin: 4px 0; }
+  .card .who { font-weight: 600; }
+  .conflict { background: var(--warn-bg); border: 1px solid #f0d89a; border-radius: 8px; padding: 8px 12px; margin: 10px 0 2px; font-size: 13.5px; }
+  .conflict .t { font-weight: 700; color: var(--warn); }
+  .conflict .judge { display: block; margin-top: 3px; }
+  .timeline { background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--fact); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+  .timeline ol { list-style: none; margin: 0; padding: 0; }
+  .timeline li { display: grid; grid-template-columns: 150px 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--line); }
+  .timeline li:last-child { border-bottom: 0; }
+  .timeline .d { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .timeline li.out .d { color: var(--muted); font-weight: 500; }
+  .timeline li.key .d { color: var(--fact); }
+  .tag-out { display: inline-block; font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 4px; font-weight: 500; }
+  a.src { font-size: 12px; color: var(--muted); text-decoration: none; white-space: nowrap; margin-left: 2px; }
+  a.src:hover { color: var(--fact); text-decoration: underline; }
+  .sources table { width: 100%; border-collapse: collapse; background: var(--paper); font-size: 13.5px; margin-bottom: 18px; }
+  .sources th, .sources td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: left; vertical-align: top; }
+  .sources th { background: #eef0f3; font-size: 12.5px; }
+  .sources td:first-child { white-space: nowrap; font-weight: 700; }
+  .sources td:nth-child(2) { white-space: nowrap; }
+  .sources tr:target { background: #fff3c4; }
+  .sources a { color: var(--fact); word-break: break-all; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>구로주공 1·2차 요약 보고서</h1>
+  <div class="meta">서울 구로구 구로동 685-222 일대 · 대상 기간 2026-09-13 ~ 2026-12-13 · 작성 2026-12-13</div>
+</header>
+
+<div class="notice">
+  이 보고서는 공개된 보도자료, 블로그 분석 글, 임장기에 나온 <b>사실과 의견을 출처와 함께 옮긴 것</b>입니다. 작성자의 매수 의견이나 가격 판단은 넣지 않았고, 가격(호가·실거래가)도 넣지 않았습니다.
+  <ul>
+    <li>출처는 총 30건입니다: 보도 20건(공식 7, 언론 13), 보고서 3건, 임장 7건.</li>
+    <li>증권사나 연구소의 공개 보고서는 찾지 못해서, [보고서] 3건은 모두 개인 블로거의 사업성 분석 글입니다.</li>
+    <li>로그인이 필요한 네이버 카페 등은 제외했습니다.</li>
+    <li>서울시 고시 제2026-670호 원문과 추진위 승인 고시 원문은 찾지 못해서 언론 보도로 확인했습니다.</li>
+  </ul>
+  <div class="legend">
+    <span><b style="background:var(--fact)"></b>사실 카드</span>
+    <span><b style="background:var(--opin)"></b>의견 카드 (전망·평가, 누구의 의견인지 표기)</span>
+    <span><b style="background:#f0d89a"></b>출처 간 불일치와 신빙성 판단</span>
+    <span>[보도 N]·[보고서 N]·[임장 N]을 누르면 출처 목록으로 이동합니다</span>
+  </div>
+</div>
+
+<nav>
+  <a href="#good">1. 호재</a><a href="#risk">2. 리스크</a><a href="#sources">3. 출처</a>
+</nav>
+
+<!-- ===================== 호재 ===================== -->
+<h2 id="good" class="good">1. 호재</h2>
+
+<h3>1-1. 재건축 진행 상황</h3>
+
+<div class="timeline">
+  <div class="card-label" style="font-size:12px;font-weight:700;color:var(--fact);margin-bottom:6px">사실 · 날짜순 타임라인</div>
+  <ol>
+    <li class="out"><span class="d">1986 / 1987</span><span>1차(1,400세대)가 1986년, 2차(726세대)가 1987년에 준공됐습니다. <span class="tag-out">기간 외</span> [임장 3][임장 4][임장 1]</span></li>
+    <li class="out"><span class="d">2018</span><span>안전진단에서 D등급(조건부 재건축) 판정을 받았습니다. <span class="tag-out">기간 외</span> [보도 8][보도 11][보도 19]</span></li>
+    <li class="out"><span class="d">2020</span><span>정비계획 주민제안 절차가 시작됐습니다. 이후 준공업지역 용적률 한도, 상가·종교시설 필지 편입 협의, 사업성 부족으로 지연됐습니다. <span class="tag-out">기간 외</span> [보도 8][보도 17][보도 18]</span></li>
+    <li class="out"><span class="d">2024-12 또는 2025</span><span>신속통합기획 방식으로 전환했습니다. <span class="tag-out">기간 외</span> [보도 19][보도 8][보도 11]</span></li>
+    <li class="out"><span class="d">2025-09</span><span>서울시가 정비기본계획을 바꿔 준공업지역 용적률을 250%에서 400%로 완화하고, 사업성 보정계수를 도입했습니다. <span class="tag-out">기간 외</span> [보도 18][보도 17]</span></li>
+    <li class="out"><span class="d">2026-03-19 ~ 04-20</span><span>정비구역 지정과 정비계획 결정(안)이 주민공람됐습니다. <span class="tag-out">기간 외</span> [보도 1][보도 20]</span></li>
+    <li class="out"><span class="d">2026-08-05</span><span>서울시 도시계획위원회 신속통합기획 수권분과위원회가 "수정가결"했습니다. <span class="tag-out">기간 외</span> [보도 17][보도 18]</span></li>
+    <li class="out"><span class="d">2026-08</span><span>추진준비위원회가 추진위 구성 동의율 70% 이상을 확보했다고 밝혔습니다(준비위 측 발표). <span class="tag-out">기간 외</span> [보도 11]</span></li>
+    <li class="key"><span class="d">2026-09-23</span><span>구로구가 수권분과 심의 결과를 반영해 재공람을 공고했습니다(구로구 공고 제2026-1645호). 의견청취 기간은 09-23 ~ 10-23입니다. [보도 1][보도 2][보도 9]</span></li>
+    <li class="key"><span class="d">2026-11-26</span><span><b>서울시가 정비구역 지정과 정비계획 결정을 고시했습니다</b>(서울특별시 고시 제2026-670호). [보도 3][보도 10][보도 11][보고서 2]</span></li>
+    <li class="key"><span class="d">2026-11-27</span><span><b>구로구가 조합설립추진위원회를 승인했다</b>고 보도됐습니다. 추진위원장은 조시원, 추진위원은 117명입니다. 구청 고시 원문은 확인하지 못했습니다. [보도 12]</span></li>
+    <li class="key"><span class="d">2026-12-04</span><span>국토교통부가 제5차 국가철도망 구축계획(안)을 공개했고, 서울시는 구로차량기지 이전이 계획안에 반영됐다고 발표했습니다. 최종 확정·고시는 아직입니다. [보도 13][보도 14]</span></li>
+    <li><span class="d">2026-12-31 (예정)</span><span>서울 전역 토지거래허가구역 지정기간이 만료됩니다. 재지정 여부는 확인하지 못했습니다. [보도 7][보도 15]</span></li>
+    <li><span class="d">고시일 후 4년 이내</span><span>사업시행 예정 시기입니다. [보도 10]</span></li>
+  </ol>
+  <p class="muted" style="margin:10px 0 0;font-size:13.5px">아직 없는 단계: 조합설립인가, 시공사 선정, 건축심의, 사업시행인가, 관리처분, 이주. [보도 12][보고서 1]</p>
+
+  <div class="conflict"><span class="t">출처 간 불일치 · 추진위 승인 여부</span><br>
+    12-03 기사는 11-27 승인과 12-03 고시를 보도했고 [보도 12], 12-11 임장기도 "추진위 승인"이라고 적었습니다 [임장 7].
+    반면 11-29 기사는 "연말 추진위 승인 목표"라고 썼고 위원장 직함도 "추진준비위원장"이었습니다 [보도 11]. 11-28 블로그 글도 "추진위도 꾸려지기 전"이라고 적었습니다 [보고서 2].
+    <span class="judge">→ <b>신빙성: [보도 12] 우세.</b> 더 최근이고 구청 고시를 인용했습니다. 다만 고시 원문은 확인하지 못했습니다.</span></div>
+  <div class="conflict"><span class="t">출처 간 불일치 · 신속통합기획 전환 시점</span><br>
+    한 기사는 2024-12에 신통 방식으로 전환했다고 썼고 [보도 19], 다른 기사는 2025년에 신통 자문을 신청했다고 썼습니다 [보도 8][보도 11].
+    <span class="judge">→ <b>신빙성: 판정 보류.</b> 같은 등급의 언론끼리 다르고, 공람 도서의 추진경과 항목명은 판독하지 못했습니다 [보도 5].</span></div>
+  <div class="conflict"><span class="t">출처 간 불일치 · 재공람 종료일</span><br>
+    10-01 기사의 "내달 23일까지"라는 표현은 11-23으로 읽힐 수 있습니다 [보도 9]. 공고 원문은 10-23이라고 적었습니다 [보도 1].
+    <span class="judge">→ <b>신빙성: [보도 1] 우세.</b> 공식 공고입니다.</span></div>
+  <div class="conflict"><span class="t">출처 간 불일치 · 구로구청 현황 페이지</span><br>
+    구청 페이지는 아직 "정비구역 지정 진행 중"이라고 적혀 있습니다 [보도 6]. 그러나 서울시 고시 목록에는 11-26 지정 고시가 올라 있습니다 [보도 3].
+    <span class="judge">→ <b>신빙성: [보도 3] 우세.</b> 같은 공식 등급이지만 더 최근입니다. 구청 페이지는 갱신되지 않은 것으로 보입니다.</span></div>
+  <div class="conflict"><span class="t">출처 간 불일치 · 2차 준공 월</span><br>
+    한 블로그는 1987-09(사용승인)라고 썼지만, 같은 글의 요약에는 "1987년 6월"이라고 적혀 있습니다 [임장 3]. 다른 글들은 월을 적지 않았습니다 [임장 1][임장 4].
+    <span class="judge">→ <b>신빙성: 판정 보류.</b> 모두 블로그입니다. 1987년이라는 점은 일치합니다.</span></div>
+</div>
+
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실 · 정비계획 개요</div>
+    <ul>
+      <li>1·2차를 하나로 묶은 <b>통합 재건축</b>입니다. [임장 3][보도 20][보고서 3]</li>
+      <li>정비구역 면적은 119,243.2㎡이고, 준공업지역을 유지합니다. [보도 1][보도 8][보도 10]</li>
+      <li>지하 3층 ~ 지상 최고 49층, 32개 동 규모입니다. [보도 8][보도 11]</li>
+      <li>기존 2,126세대가 <b>3,289세대</b>로 늘어나고, 그중 공공(임대)주택은 334세대입니다. [보도 8][보도 10][보도 17]</li>
+      <li>계획용적률은 329.35%입니다. 획지1(최고 49층)과 획지2(최고 40층)로 나뉩니다. [보도 11][보도 10][보고서 1]</li>
+      <li>기존 용적률은 1차 153%, 2차 156%입니다. [보도 20][임장 2][임장 4]</li>
+      <li>1차는 중대형 위주(전용 약 73~84㎡), 2차는 소형 위주(전용 약 32~64㎡)입니다. [임장 3][보도 20]</li>
+      <li>주차는 세대당 약 1.8대로 계획됐습니다. [보도 11][보고서 1]</li>
+      <li>구일초와 구일고 사이 도로 신설, 남북 공공보행통로, 단지 내 입체결정도로, 구로1동주민센터 재배치가 계획됐습니다. [보도 8][보도 17]</li>
+    </ul>
+    <div class="conflict"><span class="t">출처 간 불일치 · 공공(임대)주택 세대수</span><br>
+      2026-03 공람 시점 기사는 333세대라고 썼습니다 [보도 20]. 재공람 이후 기사들은 334세대라고 씁니다 [보도 8][보도 11][보도 17].
+      <span class="judge">→ <b>신빙성: 334세대 우세.</b> 더 최근이고 여러 보도가 일치합니다. 수권분과 수정가결로 바뀌었을 수 있습니다.</span></div>
+    <div class="conflict"><span class="t">출처 간 불일치 · 기존 용적률</span><br>
+      차수별로는 153%·156%이고 [보도 20], 통합 수치로는 154.3%입니다 [보고서 1].
+      <span class="judge">→ <b>모순 아님.</b> 통합 수치는 차수별 수치의 가중평균입니다. 언론의 차수별 수치를 채택했습니다.</span></div>
+  </div>
+  <div class="card opin">
+    <div class="label">의견 · 재건축 진행</div>
+    <ul>
+      <li><span class="who">조시원 추진준비위원장</span>: "정비구역 지정 고시는 끝이 아니라 새로운 시작"이라며, 조합설립 등 남은 절차를 소유주와 함께 준비하겠다고 말했습니다. [보도 11]</li>
+      <li><span class="who">정비업계 관계자</span>: 정비구역 지정과 추진위 승인 이후의 사업 속도가 관건이라고 봤습니다. [보도 8]</li>
+      <li><span class="who">서울시 주택정책과장</span>: 3,000세대가 넘는 공급으로 구로차량기지 일대 주거환경이 크게 개선되고 서남권 주택공급에 기여할 것으로 기대했습니다. <span class="tag-out">기간 외</span> [보도 17]</li>
+      <li><span class="who">임장 3 작성자</span>: 대지지분이 넉넉하다는 점을 들어 구로구의 대표 재건축 추진 단지로 봤습니다. [임장 3]</li>
+      <li><span class="who">임장 5 작성자</span>: 구일동 일대 재건축 순서는 구로주공이 가장 빠르고, 중앙구로하이츠와 현대연예인이 뒤를 이을 것으로 봤습니다. [임장 5]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>1-2. 사업성: 준공업지역 용적률 완화와 보정계수</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실</div>
+    <ul>
+      <li>서울시의 준공업지역 용적률 완화(250% → 400%)와 사업성 보정계수 적용 이후, 2020년부터 지연되던 사업이 다시 추진됐습니다. <span class="tag-out">기간 외</span> [보도 17][보도 18]</li>
+      <li>이 단지는 보정계수 최대치인 2.0을 적용받았습니다. [보도 8][보도 11]</li>
+      <li>단지 공시지가가 서울 평균의 절반에 못 미쳐 보정계수 상한을 받았다는 계산이 있습니다. [보고서 1][보고서 2]</li>
+      <li>재공람 공고의 추정 비례율은 <b>105.46%</b>입니다. [보도 9][보도 8][보도 10]</li>
+    </ul>
+    <div class="conflict"><span class="t">출처 간 불일치 · 추정 비례율 표기</span><br>
+      대부분의 보도는 105.46%입니다 [보도 9][보도 8]. 같은 기사 안에 105.45%라는 표기가 있고 [보도 10], 한 블로그는 105.47%라고 적었습니다 [보고서 1].
+      <span class="judge">→ <b>신빙성: 105.46% 우세.</b> 공고 수치를 인용한 다수 보도입니다. 나머지는 반올림이나 오기로 보입니다.</span></div>
+    <div class="conflict"><span class="t">출처 간 불일치 · 일반분양 세대수</span><br>
+      한 블로그는 829세대(3,289 − 조합원 2,126 − 공공 334)라고 계산했고 [보고서 1], 다른 블로그는 915세대라고 적었습니다 [보고서 2].
+      <span class="judge">→ <b>신빙성: [보고서 1] 우세.</b> 산식이 명시돼 있고 산술적으로 맞습니다. 공식 수치는 확인하지 못했습니다.</span></div>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">보고서 2 작성자</span>: 일반분양 비중이 커서, 최근 정비구역이 지정된 다른 단지보다 비례율의 출발선이 높다고 봤습니다. [보고서 2]</li>
+      <li><span class="who">같은 작성자</span>: 다만 종전자산을 공시가격 보정률로 낮게 잡으면 비례율이 높게 나온다고 지적했습니다. 그래서 비례율이 100%를 넘는다고 분담금이 없는 것은 아니라고 했습니다. [보고서 2]</li>
+      <li><span class="who">정비업계 관계자</span>: 사업성 개선이 기대되는 "매머드급 단지"이고, 재건축 후 구로·가산 일대의 대장 단지가 될 것으로 전망했습니다. <span class="tag-out">기간 외</span> [보도 19]</li>
+      <li><span class="who">임장 7 작성자</span>: 자신이 본 재건축 추진 단지 중 사업성이 가장 좋다고 평가했습니다. [임장 7]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>1-3. 교통: 구로차량기지 이전</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실</div>
+    <ul>
+      <li>차량기지는 단지 동쪽에 맞닿아 있습니다. 면적은 약 15만㎡이고, 1974년부터 운영됐습니다. [보도 8][보도 13][보고서 1]</li>
+      <li>2026-12-04 공개된 제5차 국가철도망 구축계획(안)에 이전이 반영됐다고 서울시가 발표했습니다. [보도 13][보도 14]</li>
+      <li>새 이전 대상지는 공개되지 않았습니다. 국토부는 철도산업위원회 심의를 거쳐 연내 확정·고시할 예정이라고 보도됐습니다. [보도 13]</li>
+      <li>2023년 광명 노온사동 이전안은 무산됐습니다. 2025년 7~11월에는 주민 30,866명이 이전 촉구 서명에 참여했습니다. [보도 13]</li>
+    </ul>
+    <div class="conflict"><span class="t">출처 간 불일치 · 차량기지 면적</span><br>
+      기사는 약 15만㎡라고 썼고 [보도 13], 블로그는 "약 7만 평"이라고 적었습니다 [임장 4].
+      <span class="judge">→ <b>신빙성: [보도 13] 우세.</b> 언론 보도가 블로그보다 우선입니다.</span></div>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">서울시</span>: 이전되면 끊겨 있던 생활권이 연결되고 서남권 도시공간을 재편할 수 있다고 봤습니다. [보도 14]</li>
+      <li><span class="who">천지일보 기자</span>: 대상지 선정, 해당 지자체와의 협의, 재원이 변수라고 짚었습니다. [보도 13]</li>
+      <li><span class="who">임장 5 작성자</span>: 계획안 반영을 "가장 확실한 호재"로 꼽았습니다. 차량기지 서쪽의 구로주공 재건축과 동쪽의 신통 재개발이 함께 진행되면 청량리처럼 크게 바뀔 수 있다고 전망했습니다. [임장 5]</li>
+      <li><span class="who">임장 4 작성자</span>: 이전 여부가 '구일섬'의 미래를 좌우한다고 봤습니다(계획안 공개 전인 11-12 작성). [임장 4]</li>
+      <li><span class="who">임장 7 작성자</span>: 이전을 기대하기 어렵다고 봤습니다(방문은 계획안 공개 전). [임장 7]</li>
+      <li><span class="who">보고서 1 작성자</span>: 국가철도망 반영 여부를 변수로 꼽았습니다(11-27 작성). [보고서 1]</li>
+    </ul>
+    <div class="conflict"><span class="t">출처 간 불일치 · 이전 전망</span><br>
+      "가장 확실한 호재"라는 평가가 있고 [임장 5], "기대하기 힘들다"·"국가계획 반영 미확정"이라는 평가도 있습니다 [임장 7][임장 4].
+      <span class="judge">→ <b>신빙성: 사실관계는 12-04 계획안 반영이 최신입니다</b> [보도 13][보도 14]. [임장 4]와 [임장 7]은 그 이전 정보에 근거했습니다. 최종 확정·고시는 아직입니다.</span></div>
+  </div>
+</div>
+
+<h3>1-4. 교통: 기존 노선과 철도 계획</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실</div>
+    <ul>
+      <li>단지는 1호선 구일역 생활권입니다. [보도 8][보도 10]</li>
+      <li>기사는 7호선 가산디지털단지역과 신도림역 GTX-B 계획에 따른 교통 개선 기대를 언급했습니다. [보도 8]</li>
+      <li>2026-11-19 철도 지하화 종합계획 연구 결과에 "서울 경부선 서울~금천구청(34.7㎞)"이 신규 대상으로 포함됐습니다. 같은 기사에 구로역·구일역 언급은 없습니다. [보도 16]</li>
+    </ul>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">임장 5 작성자</span>: "경부선 지하화 대상에 구일역 포함", "서남선 구로1동역"을 호재로 적었습니다. <b>이 두 주장은 공식 자료로 확인하지 못했습니다.</b> [임장 5][보도 16]</li>
+      <li><span class="who">임장 4 작성자</span>: 신도림역 남쪽에서 GTX-B 공사가 진행 중인 것을 봤습니다. 구로주공 재건축, 신도림 리모델링, GTX-B 개통, 차량기지 이전이 하나씩 풀릴 때마다 평가가 달라질 여지가 크다고 봤습니다. [임장 4]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>1-5. 개발계획: 주변 정비사업과 역세권 계획</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실</div>
+    <ul>
+      <li>서울시는 2026-09에 「구로역 및 신도림역세권 지구단위계획」 결정(변경)(안) 열람공고(구로구 공고 제2026-1613호)를 게시했습니다. 11월에는 재열람공고(제2026-2041호)를 게시했습니다. [보도 4][보도 3]</li>
+      <li>주변에서는 구로동 400-1·466·511, 구로보광 등의 정비사업이 추진 중입니다. [보도 8][보도 11]</li>
+      <li>구로동 466 일대는 2026-07 신통기획이 확정됐다는 글이 있습니다(최고 40층, 약 1,500세대). [보고서 3]</li>
+    </ul>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">디벨로퍼뉴스 기자</span>: 구로 CJ공장부지 개발과 주변 정비사업이 일대 주거환경 변화를 이끌 것으로 전망했습니다. [보도 11]</li>
+      <li><span class="who">보고서 3 작성자</span>: 구로역 주변 정비사업이 모두 약 6,800세대라고 썼습니다(사업별 단계는 서로 다름). 구로동을 2027년 관심 지역으로 추천했습니다. [보고서 3]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>1-6. 입지·생활</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실 · 현장 관찰</div>
+    <ul>
+      <li><b>학교</b>: 구일초·중·고가 단지에 붙어 있거나 도보권입니다. 구일초까지는 큰길 횡단이나 신호등 없이 평지로 통학할 수 있습니다. [보도 8][임장 3][임장 4][임장 6]</li>
+      <li><b>자연</b>: 안양천 산책로와 신구로유수지 생태공원이 가깝습니다. [보도 10][임장 7]</li>
+      <li><b>상권</b>: 단지 안에 마트·정육점·학원이 있습니다. 대형마트는 없고 홈플러스 익스프레스가 있습니다. 1단지부터 현대연예인아파트까지 상가가 이어집니다. [임장 6][임장 7][임장 2]</li>
+      <li><b>학원 셔틀</b>: 목동 학원가 셔틀이 단지까지 옵니다. [임장 5][임장 6][임장 7]</li>
+      <li><b>동 배치</b>: 동 사이 간격이 넓고, 거의 전 세대가 남향입니다. 단지 안에 수목이 울창합니다. [임장 6][임장 2][임장 3]</li>
+      <li><b>분위기</b>: 저녁에도 아이들이 자전거나 킥보드를 타는 모습이 보였습니다. [임장 5]</li>
+    </ul>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">임장 7 작성자</span>: "구일섬"이라는 고립성이 실제로는 단점이 아니라고 봤습니다. 단지 분위기는 임장한 곳 중 가장 좋았다며 '평화'라는 말로 요약했습니다. [임장 7]</li>
+      <li><span class="who">임장 1 작성자</span>: "평촌 바이브"라고 표현하며 "구로 원픽"이라고 했습니다. [임장 1]</li>
+      <li><span class="who">임장 2 작성자</span>: '섬'이라는 이름과 달리 답답하지 않은 "사람 사는 동네"라고 느꼈습니다. [임장 2]</li>
+      <li><span class="who">임장 5 작성자</span>: 안전한 동네로 느꼈습니다. [임장 5]</li>
+      <li><span class="who">임장 6 작성자</span>: 초품아와 통근은 장점으로 봤지만, 단지 컨디션이 단점이 커서 매수를 "보류"했습니다(100점 중 75점). [임장 6]</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===================== 리스크 ===================== -->
+<h2 id="risk" class="risk">2. 리스크</h2>
+
+<h3>2-1. 분담금·공사비</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실</div>
+    <ul>
+      <li>재공람 공고의 추정 분담금은 기존과 비슷한 평형을 신청하는 경우를 기준으로 제시됐습니다. [보도 11]</li>
+      <li>실제 분담금은 실제 공사비, 분양수입, 종전자산 평가에 따라 달라집니다. [보도 11][보도 9]</li>
+      <li>분담금은 권리자 분양가 추정액에서 추정 권리가액을 뺀 값입니다. 양수면 납부하고, 음수면 환급받습니다. [보도 9]</li>
+      <li>종전자산은 2025년 공시가격에 보정률 1.75를 곱해 추정했습니다. [보고서 1][보고서 2]</li>
+    </ul>
+    <div class="conflict"><span class="t">출처 간 불일치 · 공고상 공사비 수준</span><br>
+      두 블로그 분석이 공고의 공사비 가정을 서로 다른 수준으로 추정했습니다 [보고서 1][보고서 2].
+      <span class="judge">→ <b>신빙성: 판정 보류.</b> 둘 다 개인 분석입니다. 철거·기반시설 포함 여부 등 산정 범위가 다를 수 있고, 공고 원문은 확인하지 못했습니다.</span></div>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">디벨로퍼뉴스 기자 · 정비업계 관계자</span>: 기존 33평형 소유자가 신축 44평형을 신청할 때의 분담금 부담과, 49층 고층 설계에 따른 공사비 증가를 조합원이 따져볼 변수로 꼽았습니다. [보도 8][보도 11]</li>
+      <li><span class="who">보고서 1 작성자</span>: 공고의 공사비 가정이 최근 40~49층급 재건축 입찰 수준보다 낮다고 봤습니다.
+        <ul>
+          <li>자체 모델에서는 비례율이 100% 아래로 내려가고, 공사비가 5% 오를 때마다 비례율이 약 5%p 떨어진다고 추정했습니다.</li>
+          <li>49층 초고층과 획지1의 지하 입체도로 시공을 비용 요인으로 들었습니다.</li>
+          <li>현재 매입가에 추정 분담금을 더하면 가정 일반분양가에 근접해, 재건축 호재가 상당 부분 선반영됐다고 봤습니다. 장기 보유와 보수적 접근을 권했습니다.</li>
+        </ul>
+        [보고서 1]</li>
+      <li><span class="who">임장 3 작성자</span>: 서울 전반의 공사비 상승으로 분담금이 초기 예상보다 커질 수 있다고 우려했습니다. [임장 3]</li>
+      <li><span class="who">보고서 3 작성자</span>: 추가분담금, 공사비, 사업 기간을 고려해야 한다고 썼습니다. [보고서 3]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>2-2. 사업 기간·지연</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실</div>
+    <ul>
+      <li>2020년 주민제안 이후 용적률 한도, 필지 편입 협의, 사업성 문제로 수년간 지연됐습니다. <span class="tag-out">기간 외</span> [보도 17][보도 18]</li>
+      <li>2026-02 기사에서 업계는 4월 구역지정을 예상했지만, 실제 고시는 2026-11-26이었습니다. [보도 19][보도 10]</li>
+      <li>현재는 조합설립 전 단계입니다. [보도 12][보고서 1]</li>
+    </ul>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">현지 중개업소</span>: 입주까지 약 10년이 더 걸릴 것으로 전망했습니다(임장 6 작성자 전언). [임장 6]</li>
+      <li><span class="who">보고서 1 · 임장 4 작성자</span>: 입주까지 10년 안팎 또는 그 이상이 걸릴 것으로 봤습니다. [보고서 1][임장 4]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>2-3. 규제: 토지거래허가구역·투기과열지구·조합원 지위</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실</div>
+    <ul>
+      <li>서울 25개 구 전역의 아파트·연립·다세대가 토지거래허가구역입니다. 지정기간은 2025-10-20 ~ 2026-12-31입니다. <span class="tag-out">기간 외</span> [보도 7]</li>
+      <li>국토부는 재지정 여부를 검토 중입니다. 국토부 장관은 국감에서 "제도적 수요가 존재한다"고 답했습니다(10-13 보도). [보도 15]</li>
+      <li>조사 시점까지 재지정 결정은 확인하지 못했습니다. [보도 15]</li>
+    </ul>
+  </div>
+  <div class="card opin">
+    <div class="label">의견 · 주장(공식 자료로 확인 못 함)</div>
+    <ul>
+      <li><span class="who">보고서 2 작성자</span>의 주장은 다음과 같습니다. 투기과열지구 지정 공고 원문은 이번 조사에서 확인하지 못했습니다. [보고서 2]
+        <ul>
+          <li>구로구는 2025-10-16부터 투기과열지구입니다.</li>
+          <li>조합설립인가 후에 취득하면 조합원 자격이 없습니다(도시정비법 제39조).</li>
+          <li>토허구역에서 취득하면 2년 실거주 의무가 붙습니다.</li>
+        </ul></li>
+      <li><span class="who">임장 7 작성자</span>: 조합원 지위 승계를 위한 실거주 요건 때문에 최소 5년은 실거주할 각오가 필요하다고 봤습니다. [임장 7]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>2-4. 소음·환경</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실 · 현장 관찰</div>
+    <ul>
+      <li>단지는 '구일섬' 지형입니다. 동쪽은 구로차량기지, 북쪽은 경인선, 서쪽은 서부간선도로와 안양천, 남쪽은 남부순환로로 둘러싸여 있습니다. [보도 8][임장 4]</li>
+      <li>김포공항 항로에 따른 항공기 소음 검토 대상이라는 지적이 있습니다. [보고서 1]</li>
+      <li>여객기가 3~5분에 한 대꼴로 지나갔다는 관찰이 있습니다. [임장 3]</li>
+      <li>길에서는 대화가 어려울 정도였지만, 이중창 실내에서는 들리지 않았다는 관찰이 있습니다. [임장 7]</li>
+      <li>차량기지 소음은 동쪽 동이 아니면 거의 들리지 않았다는 관찰이 있습니다. [임장 7]</li>
+      <li>준공업지역이라 공장과 물류창고가 섞여 있습니다. [보고서 2][임장 3]</li>
+    </ul>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">임장 5 작성자</span>: 항공기 소음이 크게 신경 쓰일 정도는 아니라고 봤습니다. [임장 5]</li>
+      <li><span class="who">임장 2 작성자</span>: 2차와 1차의 철도 인접 동은 시간대별로 소음을 확인해야 한다고 했습니다. [임장 2]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>2-5. 단지 노후·생활 불편</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실 · 현장 관찰</div>
+    <ul>
+      <li><b>주차</b>: 지하주차장 없이 지상 주차장만 있습니다. 세대당 약 0.5대(1차 712대, 2차 369대)입니다. 이중주차가 주말 낮에도 있었고, 2차에서도 눈에 띄었습니다. [임장 3][임장 6][임장 2]</li>
+      <li><b>엘리베이터</b>: 리모델링 없이 구형으로 운행돼 공간이 작다는 관찰이 있습니다. 1차의 복도식 동 중에는 엘리베이터가 1대인 곳이 있습니다. [임장 6][임장 2]</li>
+      <li><b>설비</b>: 중앙난방이라 관리비가 높고, 녹물이 간혹 나온다는 전언이 있습니다. [임장 7]</li>
+      <li><b>세대 상태</b>: 리모델링 여부에 따라 세대별 차이가 큽니다. [임장 6]</li>
+      <li><b>공사</b>: 정문 쪽 건물 증설공사 때문에 먼지와 보행 안전이 우려된다는 관찰이 있습니다. [임장 6]</li>
+      <li><b>주변 신축</b>: 구일역 앞에 신축 지식산업센터 2곳이 있습니다(2025-11 준공, 2026-12 예정). [임장 5]</li>
+    </ul>
+    <div class="conflict"><span class="t">출처 간 불일치 · 복도식 여부</span><br>
+      전 세대 복도식이라는 기록이 있고 [임장 3], 계단식과 복도식이 섞여 있다는 기록도 있습니다 [임장 7]. 1차가 복도식이라는 기록도 있습니다 [임장 2].
+      <span class="judge">→ <b>신빙성: 판정 보류.</b> 모두 블로그이고, 동마다 다를 수 있습니다.</span></div>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">임장 7 작성자</span>: 지인이 이면주차 때문에 차를 빼기 어려웠다고 전했습니다. [임장 7]</li>
+      <li><span class="who">임장 6 작성자</span>: 단지 컨디션을 가장 큰 단점으로 꼽았습니다. [임장 6]</li>
+    </ul>
+  </div>
+</div>
+
+<h3>2-6. 역까지의 동선</h3>
+<div class="pair">
+  <div class="card fact">
+    <div class="label">사실 · 현장 관찰</div>
+    <ul>
+      <li>구일역은 안양천 위에 있습니다. 단지에서 가려면 1번 출구와 연결된 지붕 없는 긴 육교를 건너야 합니다. [임장 4][임장 5]</li>
+      <li>1차가 역에 더 가깝고, 2차에 가려면 1차를 지나야 합니다. [임장 7]</li>
+      <li>1호선 지선 구간이라 배차가 잦지 않습니다. [임장 7]</li>
+      <li>출근 시간 구일역은 열차를 못 타고 보낼 정도로 붐비지는 않았다는 관찰이 있습니다. [임장 5]</li>
+    </ul>
+    <div class="conflict"><span class="t">출처 간 불일치 · 구일역까지 거리</span><br>
+      기사는 약 500m라고 썼습니다 [보도 20]. 블로그들은 지도상 8분·체감 15분 [임장 7], 약 10분 [임장 3][임장 6], 지도 앱 1.3km·20분 [보고서 2]이라고 적었습니다.
+      <span class="judge">→ <b>신빙성: 판정 보류.</b> 단지가 길쭉해서 출발 동에 따라 차이가 큽니다. 기사 수치는 가장 가까운 지점 기준으로 보이고, 공식 자료는 확인하지 못했습니다.</span></div>
+  </div>
+  <div class="card opin">
+    <div class="label">의견</div>
+    <ul>
+      <li><span class="who">임장 7 작성자</span>: 체감상 15분이 걸린다고 했습니다. [임장 7]</li>
+      <li><span class="who">보고서 2 작성자</span>: 역은 도보권이 아니라고 봤습니다. [보고서 2]</li>
+      <li><span class="who">임장 4 작성자</span>: 한여름과 한겨울에는 육교 통행이 고역일 것으로 봤습니다. [임장 4]</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===================== 출처 ===================== -->
+<h2 id="sources">3. 출처</h2>
+<div class="sources">
+  <h3>[보도] 공식 출처</h3>
+  <table>
+    <tr><th>번호</th><th>날짜</th><th>기관</th><th>제목</th></tr>
+    <tr id="src-보도-1"><td>보도 1</td><td>2026-09-23</td><td>구로구(토지이음)</td><td><a href="https://www.eum.go.kr/web/cp/hr/hrPeopleHearDet.jsp?pageNo=30&amp;seq=5657">구로주공아파트 재건축사업 정비구역 지정 및 정비계획 결정(안) 재공람 공고(구로구 공고 제2026-1645호)</a></td></tr>
+    <tr id="src-보도-2"><td>보도 2</td><td>2026-09 4주</td><td>서울시 주택분야 누리집</td><td><a href="https://news.seoul.go.kr/citybuild/archives/542834">도시계획 관련 주요 열람공고 및 결정고시(9월 4주)</a></td></tr>
+    <tr id="src-보도-3"><td>보도 3</td><td>2026-11 4주</td><td>서울시 주택분야 누리집</td><td><a href="https://news.seoul.go.kr/citybuild/archives/544477">도시계획 관련 주요 열람공고 및 결정고시(11월 4주): 서울특별시 고시 제2026-670호 수록</a></td></tr>
+    <tr id="src-보도-4"><td>보도 4</td><td>2026-09 3주</td><td>서울시 주택분야 누리집</td><td><a href="https://news.seoul.go.kr/citybuild/archives/542643">도시계획 관련 주요 열람공고 및 결정고시(9월 3주): 구로구 공고 제2026-1613호 수록</a></td></tr>
+    <tr id="src-보도-5"><td>보도 5</td><td>2026-09</td><td>서울 도시공간포털</td><td><a href="https://urban.seoul.go.kr/UpisArchive/DATA/PM/wrtanc/11530PPL202604080011/BOOK/260921_%EB%8F%84%EC%8B%9C%EA%B3%84%ED%9A%8D%ED%8F%AC%ED%84%B8%EA%B2%8C%EC%8B%9C%EC%9A%A9.pdf">구로주공아파트 재건축 정비계획 재공람 도서(PDF, 일부만 판독)</a></td></tr>
+    <tr id="src-보도-6"><td>보도 6</td><td>조회 12-13</td><td>구로구청</td><td><a href="https://www.guro.go.kr/www/contents.do?key=4581">재건축사업 추진 현황</a></td></tr>
+    <tr id="src-보도-7"><td>보도 7</td><td>2025-10-15 <span class="tag-out">기간 외</span></td><td>국토교통부</td><td><a href="https://files-scs.pstatic.net/2025/10/16/UbpaVekQS2/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%B5%EA%B3%A0%EC%A0%9C2025-1219%ED%98%B8(%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%B5%EA%B3%A0%EB%AC%B8).pdf">국토교통부 공고 제2025-1219호(토지거래허가구역 지정)</a></td></tr>
+  </table>
+
+  <h3>[보도] 언론 기사</h3>
+  <table>
+    <tr><th>번호</th><th>날짜</th><th>매체(기자)</th><th>제목</th></tr>
+    <tr id="src-보도-8"><td>보도 8</td><td>2026-10-13</td><td>디벨로퍼뉴스(정미화)</td><td><a href="https://www.dpnews.co.kr/news/articleView.html?idxno=2569">구로주공, '구일섬' 판 바꾼다…최고 49층·3289세대 재건축 재공람 돌입</a></td></tr>
+    <tr id="src-보도-9"><td>보도 9</td><td>2026-10-01</td><td>위클리한국주택경제신문(박노창)</td><td><a href="https://www.arunews.com/news/articleView.html?idxno=67527">구로주공, 재건축 추정비례율 105.46%로 추산</a></td></tr>
+    <tr id="src-보도-10"><td>보도 10</td><td>2026-11-26</td><td>위클리한국주택경제신문(이혁기)</td><td><a href="https://www.arunews.com/news/articleView.html?idxno=70055">구로주공아파트, 최고 49층 3,289세대로 재건축</a></td></tr>
+    <tr id="src-보도-11"><td>보도 11</td><td>2026-11-29</td><td>디벨로퍼뉴스(정미화)</td><td><a href="https://www.dpnews.co.kr/news/articleView.html?idxno=2852">구로주공, 정비구역 지정 뚫었다…49층 청사진, 분담금 관리가 성패 가른다</a></td></tr>
+    <tr id="src-보도-12"><td>보도 12</td><td>2026-12-03</td><td>위클리한국주택경제신문(심민규)</td><td><a href="https://www.arunews.com/news/articleView.html?idxno=70366">구로주공아파트, 재건축 추진위원회 승인</a></td></tr>
+    <tr id="src-보도-13"><td>보도 13</td><td>2026-12-05</td><td>천지일보(이문성)</td><td><a href="https://www.newscj.com/news/articleView.html?idxno=3454962">구로차량기지 이전 재추진… 주민 20년 숙원사업 해결 실마리</a></td></tr>
+    <tr id="src-보도-14"><td>보도 14</td><td>2026-12-04</td><td>뉴스티앤티(전영준)</td><td><a href="https://www.newstnt.com/news/articleView.html?idxno=732396">고양신사선·2호선 김포연장·구로차량기지 이전 국가철도망 계획안 반영</a></td></tr>
+    <tr id="src-보도-15"><td>보도 15</td><td>2026-10-13</td><td>더퍼블릭(김미희)</td><td><a href="https://www.thepublic.kr/news/articleView.html?idxno=322023">연말 만료 앞둔 '서울 전역 토허제'…해제 or 축소 '갈림길' 고심</a></td></tr>
+    <tr id="src-보도-16"><td>보도 16</td><td>2026-11-19</td><td>MTN(최남영)</td><td><a href="https://news.mtn.co.kr/article/2026111914255592058">철도 지하화 대상에 서울 서빙고∼도봉산 등 9곳 추가 선정</a></td></tr>
+    <tr id="src-보도-17"><td>보도 17</td><td>2026-08-06 <span class="tag-out">기간 외</span></td><td>머니투데이(윤지혜)</td><td><a href="https://www.mt.co.kr/estate/2026/08/06/2026080608224956586">'준공 40년' 구로주공, 3289가구 대단지 탈바꿈…서울시 도계위 통과</a></td></tr>
+    <tr id="src-보도-18"><td>보도 18</td><td>2026-08-06 <span class="tag-out">기간 외</span></td><td>헤럴드경제(윤성현)</td><td><a href="https://biz.heraldcorp.com/article/10832816">대치동부터 '준공업지역' 구로까지 정비사업 확정으로 9237세대 공급</a></td></tr>
+    <tr id="src-보도-19"><td>보도 19</td><td>2026-02-12 <span class="tag-out">기간 외</span></td><td>월간도시(장귀용)</td><td><a href="https://www.monthly-city.com/news/articleView.html?idxno=247">[단독]구로주공1·2차 재건축, 신통 자문 완료…4월 구역지정할 듯</a></td></tr>
+    <tr id="src-보도-20"><td>보도 20</td><td>2026-03-20 <span class="tag-out">기간 외</span></td><td>월간도시(장귀용)</td><td><a href="https://www.monthly-city.com/news/articleView.html?idxno=272">구로주공 1·2차 정비계획 공람…3289가구 매머드 대단지로 재탄생 전망</a></td></tr>
+  </table>
+
+  <h3>[보고서] 개인 블로거 분석 글</h3>
+  <table>
+    <tr><th>번호</th><th>날짜</th><th>작성자</th><th>제목</th></tr>
+    <tr id="src-보고서-1"><td>보고서 1</td><td>2026-11-27</td><td>0choonnote</td><td><a href="https://blog.naver.com/0choonnote/224494683347">[사업성분석#22] 구로주공 아파트 재건축 분담금, 분양가, 비례율, 공사비&amp;분양가 민감도</a></td></tr>
+    <tr id="src-보고서-2"><td>보고서 2</td><td>2026-11-28</td><td>kittyj7</td><td><a href="https://blog.naver.com/kittyj7/224495530202">구로주공 재건축 정비구역 지정, 84㎡ 소유주가 34평 받는 분담금</a></td></tr>
+    <tr id="src-보고서-3"><td>보고서 3</td><td>2026-11-24</td><td>alreadynan</td><td><a href="https://blog.naver.com/alreadynan/224490351141">(내집마련 추천) 2027년 서울 부동산, 구로동을 주목하라! 6,800세대 정비사업에 역세권 개발까지 시작됐다</a></td></tr>
+  </table>
+
+  <h3>[임장] 임장기</h3>
+  <table>
+    <tr><th>번호</th><th>게시일</th><th>작성자</th><th>제목</th></tr>
+    <tr id="src-임장-1"><td>임장 1</td><td>2026-09-20</td><td>mlung222</td><td><a href="https://blog.naver.com/mlung222/224418120343">구로구 아파트 임장 후기 (개봉 현대 1차, … 구로 주공1차 &amp;2차, 구로 현대연예인 아파트)</a></td></tr>
+    <tr id="src-임장-2"><td>임장 2</td><td>2026-10-21</td><td>startannouncer</td><td><a href="https://blog.naver.com/startannouncer/224448696415">[집찾아떠나는 20대]구일역 임장 (구로주공1,2단지, 현대연예인,구일우성)</a></td></tr>
+    <tr id="src-임장-3"><td>임장 3</td><td>2026-11-10</td><td>bbbniniini</td><td><a href="https://blog.naver.com/bbbniniini/224471510850">구로 대규모 재건축 잠재력을 품은 : 구로주공 아파트 임장</a></td></tr>
+    <tr id="src-임장-4"><td>임장 4</td><td>2026-11-12</td><td>abluesky89</td><td><a href="https://blog.naver.com/abluesky89/224474069222">신도림·구로 구일섬 임장기, 철길에 갇힌 두 동네가 갈린 이유</a></td></tr>
+    <tr id="src-임장-5"><td>임장 5</td><td>2026-11-22 (방문 10월)</td><td>creatine100</td><td><a href="https://blog.naver.com/creatine100/224487149220">[구로구] 구로 주공아파트 임장</a></td></tr>
+    <tr id="src-임장-6"><td>임장 6</td><td>2026-12-01</td><td>amykim317</td><td><a href="https://blog.naver.com/amykim317/224499745644">[임장일기#1] 구로1동 구로주공 - 초품아/ 통근거리/ 재건축 이슈</a></td></tr>
+    <tr id="src-임장-7"><td>임장 7</td><td>2026-12-11 (방문은 그 이전)</td><td>oweer</td><td><a href="https://blog.naver.com/oweer/224512087164">임장 기록 │ 구로구 아파트, 「구로주공」 임장 후기 (2천세대 서울 재건축 대어)</a></td></tr>
+  </table>
+  <p class="muted" style="font-size:13px">원자료와 전체 조사 내용: 같은 폴더의 <code>조사자료.md</code>. 블로그 제목에 있던 가격 표기는 지웠습니다.</p>
+</div>
+
+</main>
+<script>
+  // [보도 8][임장 3] 같은 출처 태그를 출처 목록으로 가는 링크로 바꾼다.
+  const pattern = /\[(보도|보고서|임장) (\d+)\]/g;
+  const walker = document.createTreeWalker(document.querySelector("main"), NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) {
+    const n = walker.currentNode;
+    if (pattern.test(n.nodeValue) && !n.parentElement.closest(".sources")) nodes.push(n);
+    pattern.lastIndex = 0;
+  }
+  for (const n of nodes) {
+    const frag = document.createDocumentFragment();
+    let last = 0;
+    n.nodeValue.replace(pattern, (m, kind, num, idx) => {
+      frag.append(n.nodeValue.slice(last, idx));
+      const a = document.createElement("a");
+      a.className = "src"; a.href = `#src-${kind}-${num}`; a.textContent = m;
+      frag.append(a);
+      last = idx + m.length;
+    });
+    frag.append(n.nodeValue.slice(last));
+    n.replaceWith(frag);
+  }
+</script>
+</body>
+</html>
